@@ -1,0 +1,52 @@
+{
+    "project": "Netflix Trend Forecasting Model",
+    "task": "Annual release trend forecasting",
+    "historical_period": {
+        "start_year": 1980,
+        "end_year": 2020
+    },
+    "forecast_period": {
+        "start_year": 2021,
+        "end_year": 2025
+    },
+    "test_years": 5,
+    "forecast_horizon": 5,
+    "lag_count": 5,
+    "selected_models": {
+        "Movie": "Holt Damped Trend",
+        "TV Show": "Holt Damped Trend",
+        "Total": "Holt Damped Trend"
+    },
+    "best_model_metrics": [
+        {
+            "Series": "Movie",
+            "Best Model": "Holt Damped Trend",
+            "Holdout MAE": 190.65928337933036,
+            "Holdout RMSE": 209.0442574661904,
+            "Holdout MAPE (%)": 30.789239837333227,
+            "Holdout SMAPE (%)": 28.77636528680284
+        },
+        {
+            "Series": "TV Show",
+            "Best Model": "Holt Damped Trend",
+            "Holdout MAE": 23.33803265533579,
+            "Holdout RMSE": 24.89934591554556,
+            "Holdout MAPE (%)": 6.967112068472769,
+            "Holdout SMAPE (%)": 7.018524702261144
+        },
+        {
+            "Series": "Total",
+            "Best Model": "Holt Damped Trend",
+            "Holdout MAE": 209.49013916253617,
+            "Holdout RMSE": 231.830554692794,
+            "Holdout MAPE (%)": 21.296772726591996,
+            "Holdout SMAPE (%)": 20.564556913159432
+        }
+    ],
+    "limitations": [
+        "The dataset represents titles available in the provided Netflix catalogue rather than all global productions.",
+        "The latest year was excluded because it may be incomplete.",
+        "Prediction intervals are approximate bootstrap intervals based on recent holdout residuals.",
+        "Forecasts are educational trend estimates and are not official Netflix plans."
+    ]
+}
